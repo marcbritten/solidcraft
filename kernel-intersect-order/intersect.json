@@ -1,0 +1,6 @@
+{"commands": [
+  {"command": "file.insert_step", "params": {"path": "rounded-block-a.step"}},
+  {"command": "file.insert_step", "params": {"path": "rounded-block-b.step"}},
+  {"command": "solid.combine", "params": {"target": "Part", "tools": ["Part (2)"], "operation": "intersect"}},
+  {"command": "inspect.measure", "params": {}}
+]}
